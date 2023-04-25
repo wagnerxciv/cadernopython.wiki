@@ -45,3 +45,15 @@ criamos um multiplicador que praticamente multiplica os N° que colocamos no vsc
 `num2=int(input("digite outro numero inteiro: "))`
 `result=num1*num2`
 `print("O resultado da multiplicação é:",result)`
+
+## olauser.py
+
+criamos um codigo no qual pergunta a nossa idade e depois de darmos nossa idade ele diz se somos maior ou menor de idade:
+
+1. `print("qual e a sua idade?")`
+1. `idade=input()`
+1. `x=int(idade)`
+1. `if x>=18:`
+1.        `print("voce e maior de idade")`
+1. `if x<18:`
+1.     `print("voce e menor de idade")`
