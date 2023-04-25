@@ -60,4 +60,4 @@ criamos um codigo no qual pergunta a nossa idade e depois de darmos nossa idade 
 
 ## RANPY
 
-criamos um jogo de conversa no qual fazemos todos os códigos pelo vscode
+criamos um jogo de conversa no qual fizemos todos os códigos pelo vscode
