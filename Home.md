@@ -28,23 +28,23 @@ Identação no python(TAB) significa um bloco de código, em outras linguagens d
 
 criamos um somador que basicamente soma os N° que colocamos no vscode e também no cmd com este códigigo:
 
-`num1=input("digite um numero:")`
-`num2=input("digite outro numero:")`
-`x=float(num1)`
-`y=float(num2)`
-`resultado=x+y`
-`print(resultado)`
+1. `num1=input("digite um numero:")`
+1. `num2=input("digite outro numero:")`
+1. `x=float(num1)`
+1. `y=float(num2)`
+1. `resultado=x+y`
+1. `print(resultado)`
 
 ## 25/04/23
 ## multiplicamultiplicadordor.py
 
 criamos um multiplicador que praticamente multiplica os N° que colocamos no vscode e também no cmd com este códigigo:
 
-`print("Bem vindo ao multiplicador")`
-`num1=int(input("digite um numero inteiro: "))`
-`num2=int(input("digite outro numero inteiro: "))`
-`result=num1*num2`
-`print("O resultado da multiplicação é:",result)`
+1. `print("Bem vindo ao multiplicador")`
+1. `num1=int(input("digite um numero inteiro: "))`
+1. `num2=int(input("digite outro numero inteiro: "))`
+1. `result=num1*num2`
+1. `print("O resultado da multiplicação é:",result)`
 
 ## olauser.py
 
