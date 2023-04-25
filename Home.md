@@ -1,13 +1,23 @@
-# caderno python
-print("ola mundo")
-print("que pergunte?")
+Este é o exemplo de código em python para exibir uma mensagem na tela:
 
-Para entrar no front de comando do Windows "CMD" na barra de pesquisa de apps
+print("Olá Mundo")
 
-"Python --version" para consultar a versão do python
+Nenhum sistema operacional Windows ou interpretador Python deve ser instalado para que possa ser utilizado, nos sistemas operacionais derivados de Linux na sua maioria já vem com o interpretador Python instalado por padrão, no macOS também. Para saber se o interpretador Python está instalado e qual sua versão utilize o comando a seguir:
 
-"exit()" para sair do front comando
+python --version 
 
-identaçao: if 5>2: (tecla tab) print("cinco e maior que dois") dir exibir as pastas cd entrar nas pastas cd.. sair das pastas
+Caso não tenha o interpretador Python instalado, faça a instalação, é um pré-requisito para poder construir programas e scripts em Python.
 
-str() (palavra ou frase) int() (inteiro) float() (real)
+Para entrar no prompt de comando do windows devo digitar cmd na barra de pesquisa do windows:
+
+cmd
+
+Para entrar no prompt do python digite python:
+
+python
+
+Para sair do prompt do python digite:
+
+exit()
+
+Identação no python(TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação(TAB)
