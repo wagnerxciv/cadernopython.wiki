@@ -24,4 +24,12 @@ Identação no python(TAB) significa um bloco de código, em outras linguagens d
 
 multiplicador
 
-criamos um multiplicador que basicamente multiplica os N° que colocamos no vscode e também no cmd
+criamos um multiplicador que basicamente multiplica os N° que colocamos no vscode e também no cmd com este códigigo:
+
+num1=input("digite um numero:")
+num2=input("digite outro numero:")
+x=float(num1)
+y=float(num2)
+resultado=x*y
+print(resultado)
+
