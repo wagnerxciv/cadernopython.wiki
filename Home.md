@@ -21,3 +21,7 @@ Para sair do prompt do python digite:
 exit()
 
 Identação no python(TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação(TAB)
+
+multiplicador
+
+criamos um multiplicador que basicamente multiplica os N° que colocamos no vscode e também no cmd
