@@ -40,10 +40,10 @@ print(resultado)
 
 criamos um multiplicador que praticamente multiplica os N° que colocamos no vscode e também no cmd com este códigigo:
 
-num1=input("digite um numero:")
-num2=input("digite outro numero:")
-x=float(num1)
-y=float(num2)
-resultado=x*y
-print(resultado)
+`num1=input("digite um numero:")`
+`num2=input("digite outro numero:")`
+`x=float(num1)`
+`y=float(num2)`
+`resultado=x*y`
+`print(resultado)`
 
