@@ -57,3 +57,7 @@ criamos um codigo no qual pergunta a nossa idade e depois de darmos nossa idade 
 1.        `print("voce e maior de idade")`
 1. `if x<18:`
 1.     `print("voce e menor de idade")`
+
+## RANPY
+
+criamos um jogo de conversa no qual fazemos todos os códigos pelo vscode
