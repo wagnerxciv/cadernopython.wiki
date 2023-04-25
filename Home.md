@@ -40,10 +40,8 @@ criamos um somador que basicamente soma os N° que colocamos no vscode e também
 
 criamos um multiplicador que praticamente multiplica os N° que colocamos no vscode e também no cmd com este códigigo:
 
-`num1=input("digite um numero:")`
-`num2=input("digite outro numero:")`
-`x=float(num1)`
-`y=float(num2)`
-`resultado=x*y`
-`print(resultado)`
-
+`print("Bem vindo ao multiplicador")`
+`num1=int(input("digite um numero inteiro: "))`
+`num2=int(input("digite outro numero inteiro: "))`
+`result=num1*num2`
+`print("O resultado da multiplicação é:",result)`
