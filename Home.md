@@ -61,3 +61,20 @@ criamos um codigo no qual pergunta a nossa idade e depois de darmos nossa idade 
 ## RANPY
 
 criamos um jogo de conversa no qual fizemos todos os códigos pelo vscode
+ ## 3 - Jogo RENPY Questões:
+
+3.1 - O que é RENPY?
+
+R:Um software parta jogar e programar jogos da novela visual
+
+3.2 - Como feito para instalar e criar um novo jogo no RENPY?
+
+R: : Acessamos o site oficial do renpy, realizamos o download, em seguida, descompactamos a pasta zip do jogo, e instalamos, , descompactada e mandamos a pasta game para uma pasta vazia em seguida, entramos na pasta renpy.exe e pelas configurações iniciais, clicamos em criar novo projeto e seguimos os passos que é pedido um dos passos é selecionar uma pasta (no caso a que criamos e jogamos a pasta game dentro), abrimos a pasta criada no vs code estúdio, lá é possível fazer as mudanças e os acréscimos no game.
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R: usamos o comando "show" e o nome que esta intitulada sua imagem png salva. E para atribuir o nome usamos o comando "define" para definir uma nova caixa de fala e atribuimos uma letra "e" para identificar o personagem e depois atribuimos "Character("Nome")" para atribuir um nome ao personagem
+
+3.4 - Como exibir a fala do personagem?
+
+R: usamos a caracteristicas unica que atribuimos ao comando "define" no caso o "e" abrimos aspas e escrevemos a fala em seguida fechamos aspas
