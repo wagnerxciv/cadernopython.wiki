@@ -61,7 +61,8 @@ criamos um codigo no qual pergunta a nossa idade e depois de darmos nossa idade 
 ## RANPY
 
 criamos um jogo de conversa no qual fizemos todos os códigos pelo vscode
- ## 3 - Jogo RENPY Questões:
+ ## 27/04/23
+3 - Jogo RENPY Questões:
 
 3.1 - O que é RENPY?
 
