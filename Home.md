@@ -83,29 +83,30 @@ R: usamos a caracteristicas unica que atribuimos ao comando "define" no caso o "
 ## 28/04/2023
 
 4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
-R:Para criar um menu de decisão no ranpy, é preciso inserirmos o seguinte código após uma pergunta de um dos personagens:
-`menu:`
+R:
+Para criar um menu de decisão no ranpy, é preciso inserirmos o seguinte código após uma pergunta de um dos personagens:
+1. `menu:`
 
-    `"Não, sou casada!":`
-        `jump choco1`
+1.     `"Não, sou casada!":`
+1.         `jump choco1`
 
-    `"sim, sasuke":`
-        `jump choco2`
+1.     `"sim, sasuke":`
+1.         `jump choco2`
 
-`label choco1:`
+1. `label choco1:`
 
-    `s "Tudo bem eu entendo... bom ja que nao quer eu não posso fazer nada, mais você não sabe oque perdeu"`
+1.     `s "Tudo bem eu entendo... bom ja que nao quer eu não posso fazer nada, mais você não sabe oque perdeu"`
 
-    `jump ssk`
+1.     `jump ssk`
 
-`label choco2:`
+1. `label choco2:`
 
-    `s "Pode entrar então sinta-se em casa, pode fazer oq quiser!"`
+1.     `s "Pode entrar então sinta-se em casa, pode fazer oq quiser!"`
 
-    `s "Comigo também!..."`
+1.     `s "Comigo também!..."`
 
-    `jump ssk`
+1.     `jump ssk`
 
-`label ssk:`
+1. `label ssk:`
 
-    `"fim ;)"`
+1.     `"fim ;)"`
