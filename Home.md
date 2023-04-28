@@ -79,3 +79,33 @@ R: usamos o comando "show" e o nome que esta intitulada sua imagem png salva. E 
 3.4 - Como exibir a fala do personagem?
 
 R: usamos a caracteristicas unica que atribuimos ao comando "define" no caso o "e" abrimos aspas e escrevemos a fala em seguida fechamos aspas
+
+## 28/04/2023
+
+4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+R:Para criar um menu de decisão no ranpy, é preciso inserirmos o seguinte código após uma pergunta de um dos personagens:
+`menu:`
+
+    `"Não, sou casada!":`
+        `jump choco1`
+
+    `"sim, sasuke":`
+        `jump choco2`
+
+`label choco1:`
+
+    `s "Tudo bem eu entendo... bom ja que nao quer eu não posso fazer nada, mais você não sabe oque perdeu"`
+
+    `jump ssk`
+
+`label choco2:`
+
+    `s "Pode entrar então sinta-se em casa, pode fazer oq quiser!"`
+
+    `s "Comigo também!..."`
+
+    `jump ssk`
+
+`label ssk:`
+
+    `"fim ;)"`
