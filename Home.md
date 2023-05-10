@@ -139,8 +139,8 @@ Comando para identificar consoantes e vogais: `1. letrinha=input("Digite uma let
 1. `elif letrinha=="u":`
 1. `print("Voce digitou uma vogal")`
 1. `outro:`
-1. `print("Voce digitou uma consoante")``
-1. `Código 2: `1. letra=input("Digite uma letra: \n")`
+1. `print("Voce digitou uma consoante")`
+1. `Código 2: 1. letra=input("Digite uma letra: \n")`
 1. `vogais=["a","e","i","o","u"]`
 1. `se letra em vogais:`
 1. `print("A letra ",letra,"E uma vogal")`
