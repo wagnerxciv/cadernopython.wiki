@@ -114,7 +114,7 @@ Para criar um menu de decisão no ranpy, é preciso inserirmos o seguinte códig
 # 5.1 exercícios pyton
 
 ## Dia 08/05
-Código Python: `Seja bem vindo nome = `input("Insira seu Nome:") print("Seja Bem Vindo : " + nome)``
+Código Python: Seja bem vindo nome = `input("Insira seu Nome:") print("Seja Bem Vindo : " + nome)
 
 Codigo Fahrenheit em Celsius: `1.f=input("Qual a temperatura em graus Fahrenheit?")`
 
