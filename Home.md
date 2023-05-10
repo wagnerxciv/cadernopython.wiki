@@ -114,37 +114,37 @@ Para criar um menu de decisão no ranpy, é preciso inserirmos o seguinte códig
 # 5.1 exercícios pyton
 
 ## Dia 08/05
-Código Python: Seja bem vindo nome = input("Insira seu Nome:") print("Seja Bem Vindo : " + nome)
+Código Python: `Seja bem vindo nome = `input("Insira seu Nome:") print("Seja Bem Vindo : " + nome)``
 
-Codigo Fahrenheit em Celsius: `1.f=input("Qual a temperatura em graus Fahrenheit?")
+Codigo Fahrenheit em Celsius: `1.f=input("Qual a temperatura em graus Fahrenheit?")`
 
-x=float(f)
+`x=float(f)`
 
-imprimir(x)
+`imprimir(x)`
 
-c = 5 * ((x-32) / 9)
+`c = 5 * ((x-32) / 9)`
 
-imprimir(c) `
+`imprimir(c) ``
 
 # 6.1
 ## DIA 09/06
-Comando para identificar consoantes e vogais: `1. letrinha=input("Digite uma letra:\n")
+Comando para identificar consoantes e vogais: `1. letrinha=input("Digite uma letra:\n")`
 
-if letrinha=="a":
-print("Voce digitou uma vogal")
-elif letrinha=="e":
-print("Voce digitou uma vogal")
-elif letrinha=="o":
-print("Voce digitou uma vogal")
-elif letrinha=="u":
-print("Voce digitou uma vogal")
-outro:
-print("Voce digitou uma consoante")`
-Código 2: `1. letra=input("Digite uma letra: \n")
+`if letrinha=="a":`
+`print("Voce digitou uma vogal")`
+`elif letrinha=="e":`
+`print("Voce digitou uma vogal")`
+`elif letrinha=="o":`
+`print("Voce digitou uma vogal")`
+`elif letrinha=="u":`
+`print("Voce digitou uma vogal")`
+`outro:`
+`print("Voce digitou uma consoante")``
+`Código 2: `1. letra=input("Digite uma letra: \n")`
 
-vogais=["a","e","i","o","u"]
-se letra em vogais:
-print("A letra ",letra,"E uma vogal")
-outro:
-print("A letra", letra,"E uma consoante")`
+`vogais=["a","e","i","o","u"]`
+`se letra em vogais:`
+`print("A letra ",letra,"E uma vogal")`
+`outro:`
+`print("A letra", letra,"E uma consoante")`
 R: https://github.com/otaviomd12/Caderno-Phyton
