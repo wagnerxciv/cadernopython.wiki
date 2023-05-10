@@ -146,4 +146,5 @@ Comando para identificar consoantes e vogais: `1. letrinha=input("Digite uma let
 1. `print("A letra ",letra,"E uma vogal")`
 1. `outro:`
 1. `print("A letra", letra,"E uma consoante")`
+
 R: https://github.com/otaviomd12/Caderno-Phyton
