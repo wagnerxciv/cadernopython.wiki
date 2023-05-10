@@ -111,8 +111,9 @@ Para criar um menu de decisão no ranpy, é preciso inserirmos o seguinte códig
 
 1.     `"fim ;)"`
 
-## 5.1 exercícios pyton
-Dia 08/05
+# 5.1 exercícios pyton
+
+## Dia 08/05
 Código Python: Seja bem vindo nome = input("Insira seu Nome:") print("Seja Bem Vindo : " + nome)
 
 Codigo Fahrenheit em Celsius: `1.f=input("Qual a temperatura em graus Fahrenheit?")
@@ -125,7 +126,8 @@ c = 5 * ((x-32) / 9)
 
 imprimir(c) `
 
-DIA 09/06
+# 6.1
+## DIA 09/06
 Comando para identificar consoantes e vogais: `1. letrinha=input("Digite uma letra:\n")
 
 if letrinha=="a":
