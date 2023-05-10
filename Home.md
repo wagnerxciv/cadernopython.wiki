@@ -110,3 +110,41 @@ Para criar um menu de decisão no ranpy, é preciso inserirmos o seguinte códig
 1. `label ssk:`
 
 1.     `"fim ;)"`
+
+## 5 - Exercícios Python
+
+5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].
+
+R:   https://github.com/profedney/cadpython/blob/main/5bemvindo.py
+
+`nome=input("Qual seu nome?")`
+
+`print("Seja bem vindo",nome)`
+
+5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius. 
+
+R:   https://github.com/profedney/cadpython/blob/main/6f2c.py
+
+C = 5 * ((F-32) / 9).
+
+`f=input("Qual a temperatura em graus Fahrenheit? ")`
+
+`x=float(f)`
+
+`print(x)`
+
+`c = 5 * ((x-32) / 9)`
+
+`print(c)`
+
+
+
+5.3 - Faça um programa que peça para o usuario digitar uma letra e verifique se a letra é vogal ou consoante
+
+R:  https://github.com/profedney/cadpython/blob/main/7seravogal.py
+
+## 6 - Listas em Python
+
+Para criar uma lista em python declare vários itens usando colchetes como no exemplo:
+
+`vogais=["a","e","i","o","u"]`
